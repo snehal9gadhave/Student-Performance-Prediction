@@ -8,7 +8,7 @@ st.set_page_config(page_title="Student Performance Prediction",
 st.title("🎓 Student Performance Prediction")
 st.write("Predict student pass or fail using Machine Learning.")
 
-model = joblib.load("student_model.pkl")
+model = joblib.load("student_model (1).pkl")
 
 st.subheader("Enter Student Details")
 
